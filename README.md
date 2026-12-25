@@ -1,6 +1,20 @@
 # HireTrack — Full-Stack Job Application & ATS Resume Matcher
 
+[![React 18](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=111827)](https://react.dev/)
+[![Express.js](https://img.shields.io/badge/Express-4-111827?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/)
+[![Node Test](https://img.shields.io/badge/Tests-node%3Atest-339933?style=flat-square&logo=nodedotjs&logoColor=white)](backend/tests/api.test.js)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=flat-square)](LICENSE)
+
 A full-stack portfolio project built with a **React + Vite frontend** and an **Express.js REST API backend** featuring JWT authentication, a 5-stage Kanban job pipeline, live metrics, and an ATS resume-to-job-description keyword analyzer.
+
+```mermaid
+flowchart LR
+  UI["React 18 + Vite UI"] -->|"Bearer JWT"| API["Express 4 REST API"]
+  API --> Auth["scrypt + HS256 JWT Auth"]
+  API --> Pipeline["5-Stage Kanban CRUD + Stats"]
+  API --> ATS["ATS Resume vs. JD Keyword Scorer"]
+  API --> Store["JSON Store / SQL DDL Schema"]
+```
 
 ## Architecture
 
